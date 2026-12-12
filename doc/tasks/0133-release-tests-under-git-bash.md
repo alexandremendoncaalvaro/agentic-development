@@ -1,6 +1,6 @@
 # Task `0133`: Run the release tests under Git's bash on Windows
 
-**Status:** in-progress
+**Status:** done
 **Created:** 2026-12-12
 **Scope ref:** GUIDELINES.md §9.5
 **Evidence ref:**
@@ -20,7 +20,7 @@
 - [x] `npm run verify` passes from PowerShell and from Git Bash.
 - [x] CHANGELOG entry under `[Unreleased]` → `### Fixed`.
 - [x] Fresh-context review, Standards and Spec; findings fixed or logged here.
-- [ ] PR merged with CI green.
+- [x] PR merged with CI green: #208, merged as `00a1181`; CI green on Ubuntu and Windows, Node 22.13.0 and 24.x.
 
 ## Plan
 
@@ -28,7 +28,7 @@
 - [x] Red: regression test.
 - [x] Green: resolve Git's bash in the harness.
 - [x] Gate from both shells, review, commit.
-- [ ] PR, merge.
+- [x] PR, merge.
 
 ## Notes
 
@@ -38,3 +38,4 @@
 - 2026-12-12: gate, Windows, Node 25.9.0, `npm run verify` on `f7b9fcf`: Git Bash exit 0 and PowerShell exit 0, each 1776 tests (1758 pass, 0 fail, 18 skipped). On `00674d9`, PowerShell (`where.exe bash` first: System32): exit 0, the same counts, `found 0 vulnerabilities`; the pre-push hook runs it again from Git Bash.
 - 2026-12-12: fresh-context review of `f7b9fcf`, Standards and Spec, no Blocker. Standards Concern, the derived bash path was not checked: fixed in `00674d9`, which throws with the path and `git --exec-path` when it is missing; delta review of `00674d9`, no Blocker and no Concern. Standards Concern and Spec Note, the red run was not shown: logged above. Spec Concern, boxes unticked and gates unrecorded: closed by these Notes. Standards Note, the CHANGELOG entry records a maintainer-visible fix: kept, as task-0132 did.
 - 2026-12-12: found on the way, not fixed here: `npm run release` fails in `cmd.exe` with `'.' is not recognized` (issue #207). This release uses `bash scripts/release.sh`.
+- 2026-12-12: CI on #208: the regression test ran and passed on both Windows legs and was skipped on both Ubuntu legs. Merged with `--match-head-commit 8c2d2a1`.
