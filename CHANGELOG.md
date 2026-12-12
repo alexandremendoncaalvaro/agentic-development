@@ -8,6 +8,15 @@ Releases older than 0.19.0-beta.1 predate this file; their record is the annotat
 
 ### Added
 
+- `WORKFLOW.md` TL;DR gains principle 25, **Three context threads, kept
+  apart** (ADR-0102): every piece of context belongs to one thread with one
+  reader. A report must make sense to the engineer from their own conversation
+  alone, with no file, id, rule number or label they were not shown and no work
+  handed back as their task; the agent's work thread reaches the engineer only
+  as what it means for their decision; and a reply to a third person reads that
+  person's thread first and brings nothing from the other two threads they have
+  not seen. `agentic update` carries it into every machine's global instruction
+  file. `CONTEXT.md` defines the term.
 - New skill `ad-5s`: after a merge it removes the pull request's worktree,
   local and remote branch and the session's temp files, and on demand it
   sweeps the repo or a path (ADR-0101). A bundled script proves each item
