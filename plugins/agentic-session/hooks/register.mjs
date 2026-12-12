@@ -2,9 +2,10 @@
 // /ad-handoff, drawn only at or above the user's threshold (ADR-0088,
 // task-0104), and /agentic-briefing, which opens the work-in-progress briefing
 // in a pane (ADR-0090, task-0111). Shaped on Anthropic's token-weather sample:
-// read on session start, after each main-loop turn and after a compaction,
-// never on every draw. The briefing is the kit script's output, drawn as
-// printed; the plugin establishes no fact. The engine reads on(...) and
+// read on session start and after each main-loop turn, never on every draw; a
+// compaction drops the reading until the next one (task-0131). The briefing
+// is the kit script's output, drawn as printed; the plugin establishes no
+// fact. The engine reads on(...) and
 // $.noun.method(...) from source, so they are spelled literally, and helpers
 // that take $ are top-level functions. A threshold changed in /config reloads
 // the module with the new options.
@@ -33,6 +34,7 @@ import {
   HANDOFF_LABEL,
   bandLabel,
   clearLabel,
+  compactionReplacedWindow,
   fillReading,
   handoffDirs,
   handoffsSince,
@@ -137,7 +139,7 @@ export function register(on, options) {
     // A compaction of the main loop overtook the handoff: a file written for
     // the context that is gone must not clear the one that replaced it.
     if (!e.agentId) auto.cycle = null;
-    await refresh($, state);
+    await refresh($, state, { isReadingStale: compactionReplacedWindow(e, result) });
     return result;
   });
 
@@ -333,8 +335,9 @@ async function registerCommand($) {
   }
 }
 
-async function refresh($, state) {
-  await takeReading($, state);
+async function refresh($, state, { isReadingStale = false } = {}) {
+  if (isReadingStale) state.fill = null;
+  else await takeReading($, state);
   await takeBriefing($, state);
   $.ui.invalidate('ui.render');
 }
