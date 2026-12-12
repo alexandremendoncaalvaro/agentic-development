@@ -55,6 +55,13 @@ Releases older than 0.19.0-beta.1 predate this file; their record is the annotat
   the commit's tree where `core.filemode` is false (Windows). Before, every
   executable was recorded as `100644` and no receipt ever matched a commit
   (ADR-0100).
+- The `agentic-session` band no longer shows the fill from before a
+  compaction. Right after a compaction the engine still answers the last
+  response before it, so the band read about 100% of the auto-compact
+  point and kept it until the turn ended (seen at 108.4k of a 400k window,
+  where 30% was right). A compaction now drops the reading until the next
+  turn ends; a summary computed ahead of time, a skipped compaction and a
+  subagent's keep it (task-0131).
 
 ## [1.7.0] - 2026-11-21
 

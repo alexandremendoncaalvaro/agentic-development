@@ -6,6 +6,7 @@
 **Amends:** ADR-0041, its "do not package the kit as a Claude Code plugin" clause only, through the revisit trigger ADR-0041 names
 **Amended by:** ADR-0090, items 3 and 8, for the work-in-progress briefing: a display of the kit's own briefing script may summarize the work in progress, and ADR-0090 is the workflow-stage segment's own decision.
 **Amended by:** ADR-0098, item 4's "changes no prompt" and the 2026-10-13 addendum's "off by default" clear: an automatic context rollover, on by default, submits its own prompts, adds a note to a running turn and adds one system-prompt section.
+**Amended by:** the 2026-12-12 addendum, item 4's "after a compaction": a compaction drops the reading until the next turn's end (Task 0131).
 
 ## Context
 
@@ -92,3 +93,16 @@ names the handoff file to resume from. The failure notices are toasts from the
 band's plugin, the channel Task 0116 uses for a press that cannot start. The
 directory lookup assumes POSIX paths, as `ad-handoff`'s own `${TMPDIR:-/tmp}`
 does; elsewhere it finds no file and clears nothing.
+
+## Addendum 2026-12-12: a compaction drops the reading
+
+Item 4's "after a compaction" now reads "and drops it after a compaction":
+right after a compaction of the main conversation stands, the engine still
+answers the last response before it, not the compacted window (measured on
+Claude Code 2.1.335, Task 0131), and a compaction fires near the auto-compact
+point, so a reading taken then drew about 100% and kept it until the turn
+ended. The owner saw "Context 100% of the auto-compact point" at 108.4k of a
+400k window, mid-turn. Until the next turn's end the band has no reading and
+draws nothing. A summary computed ahead of time (`precompute`), a skipped
+compaction and a subagent's own compaction leave the main window as it was,
+so they keep the reading.

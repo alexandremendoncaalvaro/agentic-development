@@ -1463,3 +1463,56 @@ test('task-0127 the skill and the plugin agree on the automatic handoff contract
     );
   }
 });
+
+// Task 0131: right after a compaction that stood, the engine still answers the
+// response before it (measured on 2.1.335: 70,528 tokens after a compaction
+// that went from 82,125 to 23,297), so a reading taken then is the old fill.
+// The numbers are the owner's session of 2026-12-12, whose band showed 100%
+// at 108.4k of a 400k window (auto-compact point 367k), mid-turn: 108.4k is 27%
+// of that window and 30% of its auto-compact point, the band's measure.
+const printCase = (tokens) => ({
+  context: {
+    tokens,
+    window: 1_000_000,
+    breakdown: { isAutoCompactEnabled: true, autoCompactThreshold: 367_000 },
+  },
+});
+const bandText = (hooks, $) => {
+  const band = hooks['ui.render:AbovePrompt']($, { hasSurvey: false }, () => 'no band');
+  return band === 'no band' ? band : findElement(band, 'Text').props.children;
+};
+const compacted = { messages: [], tokensBefore: 366_823, tokensAfter: 20_715 };
+
+test('regression: task-0131 a compaction drops the fill the engine still reads from before it', async () => {
+  let tokens = 365_706;
+  const { hooks, $ } = await loadPlugin(1, async () => printCase(tokens), {
+    options: { autoHandoff: false },
+  });
+  await hooks['session.start']($, {}, async () => undefined);
+  assert.equal(bandText(hooks, $), 'Context 100% of the auto-compact point');
+  await hooks['session.compact']($, { trigger: 'auto' }, async () => compacted);
+  assert.equal(bandText(hooks, $), 'no band', 'no reading until a response after the compaction');
+  tokens = 108_435;
+  await endTurn(hooks, $);
+  assert.equal(bandText(hooks, $), 'Context 30% of the auto-compact point');
+});
+
+test('task-0131 a compaction that leaves the conversation as it was keeps the reading', async () => {
+  const { hooks, $ } = await loadPlugin(1, async () => printCase(330_000), {
+    options: { autoHandoff: false },
+  });
+  await hooks['session.start']($, {}, async () => undefined);
+  const before = 'Context 90% of the auto-compact point';
+  assert.equal(bandText(hooks, $), before);
+  // A summary computed ahead of time replaces nothing yet.
+  await hooks['session.compact']($, { trigger: 'precompute' }, async () => ({
+    messages: [],
+    tokensBefore: 330_000,
+  }));
+  assert.equal(bandText(hooks, $), before, 'precompute');
+  await hooks['session.compact']($, { trigger: 'auto' }, async () => ({ skip: 'blocked' }));
+  assert.equal(bandText(hooks, $), before, 'skipped');
+  // A subagent's own transcript: the main window is as it was.
+  await hooks['session.compact']($, { trigger: 'auto', agentId: 'a' }, async () => compacted);
+  assert.equal(bandText(hooks, $), before, 'subagent');
+});

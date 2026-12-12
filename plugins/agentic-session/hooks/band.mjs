@@ -19,6 +19,14 @@ export function fillReading(context) {
   return null;
 }
 
+// Whether a compaction replaced the main conversation's window. Until the next
+// response the engine still answers the fill from before it (task-0131), so a
+// reading taken then would draw the old percentage. A summary computed ahead of
+// time, a skipped compaction and a subagent's own leave the window as it was.
+export function compactionReplacedWindow(event, result) {
+  return !event?.agentId && event?.trigger !== 'precompute' && !result?.skip;
+}
+
 function reading(tokens, limit, basis) {
   return { percent: Math.min(100, Math.round((tokens / limit) * 100)), basis };
 }
