@@ -155,6 +155,14 @@ state, not visible structure).
 and [`src/skills/codex/ad-voice/references/application.md`](src/skills/codex/ad-voice/references/application.md),
 with byte-identical Claude Code counterparts.
 
+### Context thread
+
+**Definition:** one of the three threads of context that WORKFLOW.md TL;DR principle 25 keeps apart, each with one reader: the engineer's thread (the engineer's conversation with the agent; the engineer holds their own instructions and only the highlights of the agent's replies), the agent's work thread (files, commands, evidence), and a third person's thread (that person's conversation with the engineer, which the agent reads before answering them). Context crosses from one thread to another only as what it means for that thread's reader.
+
+_Avoid_: "three readers" (it reads as three people reviewing the same thing and does not say which thread the agent is following); "context type" (WORKFLOW.md section 1's three context types classify how context loads, not where it belongs); "context line" (the unchanged lines around a change in a diff); "track" and "lane" (they name a stream of work).
+
+**Related code:** [`WORKFLOW.md`](WORKFLOW.md) TL;DR principle 25, sliced into every machine's global instruction file by [`src/lib/global-rules.js`](src/lib/global-rules.js); governed by [`doc/adr/0102-keep-context-threads-apart.md`](doc/adr/0102-keep-context-threads-apart.md). A third person's thread is the target-thread context of the **Source-role ledger**, which enforces that case for publications.
+
 ### Kit
 
 **Definition:** the `@alexandrealvaro/agentic` npm package — a CLI plus the source-of-truth `src/skills/` tree that installs the `ad-*` skill set (and bundled Claude Code subagents) into a target project's agent surface.
