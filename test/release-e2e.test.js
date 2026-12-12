@@ -1,18 +1,34 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync, readFileSync, cpSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { delimiter, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const KIT_ROOT = fileURLToPath(new URL('..', import.meta.url));
+
+// On Windows a bare `bash` can be WSL's (System32 before Git on PATH). Git for
+// Windows ships its bash at <root>/bin, three levels above `git --exec-path`
+// (<root>/mingw64/libexec/git-core); that launcher also puts Git's /usr/bin
+// before System32, so release.sh gets Git's `find`, `sort` and `date`.
+function posixBash() {
+  if (process.platform !== 'win32') return 'bash';
+  const execPath = execFileSync('git', ['--exec-path'], { encoding: 'utf8' }).trim();
+  const bash = join(execPath, '..', '..', '..', 'bin', 'bash.exe');
+  if (!existsSync(bash)) {
+    throw new Error(`Git's bash not found at ${bash} (git --exec-path: ${execPath})`);
+  }
+  return bash;
+}
+
+const BASH = posixBash();
 
 // Integration harness: a throwaway git repo carrying a copy of scripts/ —
 // release.sh resolves its repo root as `dirname $0`/.., so the copy makes the
 // fixture repo the release target and the whole pipeline runs for real
 // (no hooks: lefthook is not installed in the fixture).
-function mkReleaseRepo({ publishTag = 'latest' } = {}) {
+function mkReleaseRepo({ publishTag = 'latest', env = process.env } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'agentic-release-e2e-'));
   const git = (...args) => execFileSync('git', ['-C', dir, ...args], { encoding: 'utf8' });
   git('init', '-q', '-b', 'chore/release-test');
@@ -40,12 +56,29 @@ function mkReleaseRepo({ publishTag = 'latest' } = {}) {
   git('add', '-A');
   git('commit', '-q', '-m', 'seed', '--no-verify');
   const releaseSh = (...args) =>
-    execFileSync('bash', [join(dir, 'scripts', 'release.sh'), ...args], {
+    execFileSync(BASH, [join(dir, 'scripts', 'release.sh'), ...args], {
       cwd: dir,
       encoding: 'utf8',
+      env,
     });
   return { dir, git, releaseSh };
 }
+
+// In PowerShell the first `bash` on PATH is WSL's System32\bash.exe, which
+// cannot read a Windows script path; `npm publish` from PowerShell hit it.
+test(
+  'regression: task-0133 release.sh runs when WSL bash leads PATH',
+  { skip: process.platform !== 'win32' },
+  (t) => {
+    const pathKey = Object.keys(process.env).find((key) => key.toUpperCase() === 'PATH');
+    const system32 = join(process.env.SystemRoot ?? 'C:\\Windows', 'System32');
+    const env = { ...process.env, [pathKey]: `${system32}${delimiter}${process.env[pathKey]}` };
+    const { dir, releaseSh } = mkReleaseRepo({ env });
+    t.after(() => rmSync(dir, { recursive: true, force: true }));
+    const out = releaseSh('prerelease', '--dry-run');
+    assert.match(out, /\[dry-run\] nothing was written, committed, or tagged/);
+  }
+);
 
 test('regression: task-0032 annotated tag body keeps markdown headings (--cleanup=whitespace)', () => {
   const { dir, git, releaseSh } = mkReleaseRepo();

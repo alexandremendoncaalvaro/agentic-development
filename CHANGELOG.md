@@ -6,6 +6,13 @@ Releases older than 0.19.0-beta.1 predate this file; their record is the annotat
 
 ## [Unreleased]
 
+### Fixed
+
+- The release tests start Git's bash on Windows, found through
+  `git --exec-path`, instead of the first `bash` on `PATH`. In PowerShell that
+  was WSL's, which cannot read a Windows script path, so `npm run verify`, and
+  with it `npm publish`'s `prepublishOnly`, failed there (task-0133).
+
 ## [1.8.0] - 2026-12-12
 
 ### Added
