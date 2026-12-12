@@ -38,6 +38,11 @@ Releases older than 0.19.0-beta.1 predate this file; their record is the annotat
 
 ### Fixed
 
+- Updated the lint toolchain's lockfile so the dependency audit is clean:
+  `eslint` 10.17.0, whose `minimatch` is 11.0.12 (GHSA-g3hv-75wg-m249,
+  GHSA-c859-jr93-m5j4), and `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m,
+  GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f). Development dependencies
+  only; the published package is unchanged (task-0132).
 - `ad-5s` fails closed in three more cases: a GitHub pull request list
   as long as its limit may be cut short, so it proves nothing; a local
   branch named like the merged one that holds none of its commits is
