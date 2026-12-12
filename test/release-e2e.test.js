@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync, readFileSync, cpSync } from 'node:fs';
+import { cpSync, existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { delimiter, join } from 'node:path';
@@ -15,7 +15,11 @@ const KIT_ROOT = fileURLToPath(new URL('..', import.meta.url));
 function posixBash() {
   if (process.platform !== 'win32') return 'bash';
   const execPath = execFileSync('git', ['--exec-path'], { encoding: 'utf8' }).trim();
-  return join(execPath, '..', '..', '..', 'bin', 'bash.exe');
+  const bash = join(execPath, '..', '..', '..', 'bin', 'bash.exe');
+  if (!existsSync(bash)) {
+    throw new Error(`Git's bash not found at ${bash} (git --exec-path: ${execPath})`);
+  }
+  return bash;
 }
 
 const BASH = posixBash();
