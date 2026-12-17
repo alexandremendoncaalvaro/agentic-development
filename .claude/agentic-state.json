@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "kitVersion": "1.7.0",
+  "kitVersion": "1.8.1",
   "agent": "claude-code",
   "skills": {
     "ad-5s": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-5s/scripts/sweep.mjs",
@@ -17,7 +17,7 @@
       ]
     },
     "ad-adr": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-adr/references/adr-template.md",
@@ -34,7 +34,7 @@
       ]
     },
     "ad-architecture": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-architecture/references/architecture-template.md",
@@ -51,7 +51,7 @@
       ]
     },
     "ad-archive": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-archive/scripts/find-terminal.mjs",
@@ -64,7 +64,7 @@
       ]
     },
     "ad-audit": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/agents/audit-group-reviewer.md",
@@ -85,7 +85,7 @@
       ]
     },
     "ad-bootstrap": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-bootstrap/references/agents-template.md",
@@ -102,7 +102,7 @@
       ]
     },
     "ad-brief": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-brief/evals/evals.json",
@@ -123,7 +123,7 @@
       ]
     },
     "ad-commit": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-commit/references/conventional-commits.md",
@@ -140,7 +140,7 @@
       ]
     },
     "ad-community-docs": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-community-docs/references/contributing-template.md",
@@ -161,7 +161,7 @@
       ]
     },
     "ad-deepen": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-deepen/references/vocabulary.md",
@@ -174,16 +174,16 @@
       ]
     },
     "ad-derisk": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-derisk/SKILL.md",
-          "sourceSha": "0e49ac28b2e67e972ab8a0df708c8d6b5422e18b1f7af66b694b3e878ca1d42c"
+          "sourceSha": "d4fe0ec4f8060a8b536d7bfeec58afeae45e26857861eb2caa05c59ec080f1aa"
         }
       ]
     },
     "ad-design": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-design/SKILL.md",
@@ -192,7 +192,7 @@
       ]
     },
     "ad-diagnose": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-diagnose/references/loop-recipes.md",
@@ -209,7 +209,7 @@
       ]
     },
     "ad-domain": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-domain/references/context-templates.md",
@@ -222,7 +222,7 @@
       ]
     },
     "ad-drift": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-drift/scripts/drift-scan.mjs",
@@ -235,7 +235,7 @@
       ]
     },
     "ad-grill-me": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-grill-me/SKILL.md",
@@ -244,7 +244,7 @@
       ]
     },
     "ad-ground": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-ground/references/output-format.md",
@@ -265,7 +265,7 @@
       ]
     },
     "ad-guidelines": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-guidelines/references/guidelines-template.md",
@@ -282,7 +282,7 @@
       ]
     },
     "ad-handoff": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-handoff/references/auto-handoff-template.md",
@@ -299,7 +299,7 @@
       ]
     },
     "ad-hooks": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-hooks/references/hook-commands.md",
@@ -364,7 +364,7 @@
       ]
     },
     "ad-level-up": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/agents/rule-candidate-reviewer.md",
@@ -377,7 +377,7 @@
       ]
     },
     "ad-merge": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-merge/scripts/gh-preflight.mjs",
@@ -390,7 +390,7 @@
       ]
     },
     "ad-next": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-next/scripts/briefing.mjs",
@@ -407,7 +407,7 @@
       ]
     },
     "ad-philosophy": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-philosophy/SKILL.md",
@@ -416,7 +416,7 @@
       ]
     },
     "ad-pr": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-pr/scripts/gh-preflight.mjs",
@@ -429,7 +429,7 @@
       ]
     },
     "ad-prd": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-prd/references/prd-template.md",
@@ -442,7 +442,7 @@
       ]
     },
     "ad-prism": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-prism/assets/audit.md",
@@ -499,7 +499,7 @@
       ]
     },
     "ad-project-state": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-project-state/references/configuration.md",
@@ -516,7 +516,7 @@
       ]
     },
     "ad-publish": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-publish/references/channel-capabilities.md",
@@ -557,7 +557,7 @@
       ]
     },
     "ad-question-me": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-question-me/SKILL.md",
@@ -566,7 +566,7 @@
       ]
     },
     "ad-release": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-release/scripts/release-plan.mjs",
@@ -587,7 +587,7 @@
       ]
     },
     "ad-report": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-report/references/composition.md",
@@ -620,7 +620,7 @@
       ]
     },
     "ad-research": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-research/references/research-template.md",
@@ -633,7 +633,7 @@
       ]
     },
     "ad-review": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/agents/fresh-context-reviewer.md",
@@ -641,12 +641,12 @@
         },
         {
           "path": ".claude/skills/ad-review/SKILL.md",
-          "sourceSha": "506c4cb9ca2d8fab609e3cb187c60d7ac0ff9d15fd7db8cdd18400485ac544c3"
+          "sourceSha": "8f6e320eca3f21c614e20382f1c21b194fab0f7057fa83131838f2fe2c487804"
         }
       ]
     },
     "ad-roadmap": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-roadmap/references/output-templates.md",
@@ -659,7 +659,7 @@
       ]
     },
     "ad-rules": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-rules/scripts/resolve-global-rules.mjs",
@@ -672,7 +672,7 @@
       ]
     },
     "ad-skill": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-skill/SKILL.md",
@@ -681,7 +681,7 @@
       ]
     },
     "ad-spec": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-spec/references/spec-template.md",
@@ -693,12 +693,12 @@
         },
         {
           "path": ".claude/skills/ad-spec/SKILL.md",
-          "sourceSha": "8c4f8d69966d0fb8c57adde1644afadb7e0910b5538b9ffd7ad6adbf6236b379"
+          "sourceSha": "6016998bafc646064f904b2ab7ddc05c07dad029e36926f6f5f61acdde068963"
         }
       ]
     },
     "ad-spike": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-spike/references/eval-format.md",
@@ -723,20 +723,32 @@
       ]
     },
     "ad-subagent": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
+          "path": ".claude/skills/ad-subagent/scripts/check-owners.mjs",
+          "sourceSha": "e799f31b49f9bfa3fb597d86809ac05c9010cc7e503e5f70bfec99a50f8aa055"
+        },
+        {
           "path": ".claude/skills/ad-subagent/SKILL.md",
-          "sourceSha": "f76aca9e46b5f0b407fa3817fc30ba98d8eecc7f0f95380315178bb00d630646"
+          "sourceSha": "1933bcfc0016e8ad16bbdb8a67947bdd0f6f726955094860c66b838baba0aff1"
         }
       ]
     },
     "ad-task": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
+        {
+          "path": ".claude/skills/ad-task/references/proof.md",
+          "sourceSha": "d71d415d54d1fa9fed286f8144fe77f7b221aea584d66c0bbeb9eb449c80e579"
+        },
         {
           "path": ".claude/skills/ad-task/references/task-template.md",
           "sourceSha": "b6d9c9dbed853d31b7211a268783bc3f37bc0f6629cb5239cba59d657248fe61"
+        },
+        {
+          "path": ".claude/skills/ad-task/scripts/check-proof.mjs",
+          "sourceSha": "aeb9d94bd2e6e4675769351e0efec612eb6a36b06641ae5c43ef44037b4840a3"
         },
         {
           "path": ".claude/skills/ad-task/scripts/next-number.mjs",
@@ -748,21 +760,21 @@
         },
         {
           "path": ".claude/skills/ad-task/SKILL.md",
-          "sourceSha": "5b5b79a9e1e90781ecd59d0574c4ac57c32e98737080626cb5a60d84965b2620"
+          "sourceSha": "5da6b7bb0956665a8ec00a384b2c9f503c212ef5349e6c36f47f1ba67e386b6e"
         }
       ]
     },
     "ad-tdd": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-tdd/SKILL.md",
-          "sourceSha": "78c1500a959a684927732ad04afe81d66f37ebe61eb3c9470ccfb16370dbf571"
+          "sourceSha": "fca144bfbded64ebb8648a3e4b2072e9e375f135e68d49f03f4bccfab148a550"
         }
       ]
     },
     "ad-tdg": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-tdg/SKILL.md",
@@ -771,7 +783,7 @@
       ]
     },
     "ad-template-tune": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-template-tune/references/curation.md",
@@ -792,7 +804,7 @@
       ]
     },
     "ad-update": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-update/SKILL.md",
@@ -801,7 +813,7 @@
       ]
     },
     "ad-voice": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-voice/references/application.md",
@@ -826,7 +838,7 @@
       ]
     },
     "ad-voice-tune": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".claude/skills/ad-voice-tune/references/calibration.md",

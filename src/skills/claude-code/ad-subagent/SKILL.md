@@ -11,6 +11,10 @@ Drafts `.claude/agents/<name>.md` (project) or `~/.claude/agents/<name>.md` (per
 
 The body becomes the subagent's role prompt. A named subagent starts with fresh conversation context and its own tools/model settings; do not rely on parent-session memory. Restate task-specific constraints and cite any project files it must follow.
 
+Before delegating, pass the goal, exact constraints, authoritative inputs and versions, expected output, an observable acceptance check and a stop condition. Send a fresh reviewer the target and standard without the author's conclusions. Ask for the inputs actually checked, missing evidence and what would reverse the answer. Verify the returned artifact against the request before relying on it. Delivery of a prompt alone proves no source was read.
+
+Optional preflight for concurrent writes. Compare the workers' intended files. To check concrete paths, pipe a JSON array such as `[{"worker":"api","writes":["src/api.js"]},{"worker":"ui","writes":["src/ui.js"]}]` to `node .claude/skills/ad-subagent/scripts/check-owners.mjs`. Substitute the loaded skill directory for a user installation. Omit readers. Use distinct worker names and literal repo-relative file paths. Exit 0 means no declared overlap, 1 lists conflicts, 2 rejects invalid input. The check folds case and slashes conservatively. Review aliases, generated files and shared contracts separately. Assign one writer or serialize conflicting changes, then check again if scope grows.
+
 ## Step 1 — Confirm target
 
 Ask the user:

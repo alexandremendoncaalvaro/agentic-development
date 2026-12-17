@@ -108,7 +108,7 @@ applicable accepted ADRs, CONTRIBUTING.md>
 ... (exactly N entries)
 
 --- SPEC SOURCES ---
-<task file Acceptance Criteria + Plan, originating spec, parent PRD,
+<task file Acceptance Criteria + Plan, relevant dated Notes and evidence references for changed criteria, originating spec, parent PRD,
 originating issue body if fetched — or "no spec source provided">
 
 --- TOOLING NOTE ---
@@ -120,6 +120,8 @@ originating issue body if fetched — or "no spec source provided">
 After write, print `wc -l <path>` alongside the path so the user has a sanity-check value. Verify the handoff-integrity gate from Step 1 still holds: the commit-message section has exactly `N` `### <sha>` entries.
 
 Advise the user to add `.agentic/reviews/` to `.gitignore` if it isn't already — handoffs are ephemeral audit artifacts, not committed history.
+
+For changed acceptance criteria, check for stale evidence on the Spec axis. Compare the current wording and tested target with the cited result. Reopen the source, including any required human decision. A passing coverage check alone establishes neither correctness nor authorization. Report uncovered changes with the affected criterion.
 
 Step 5 — review. Apply the two axes with discipline. Read the diff once, classify each finding into exactly one axis before adding it to the report.
 
@@ -135,7 +137,7 @@ Step 5 — review. Apply the two axes with discipline. Read the diff once, class
 - (a) Requirements the spec asked for that are missing or partial.
 - (b) Behaviour in the diff that wasn't asked for (scope creep).
 - (c) Requirements that look implemented but where the implementation looks wrong against the spec line.
-- Quote the spec line for each finding.
+- Check changed criteria against the supplied evidence and its tested target. Report stale or missing support. Quote the spec line for each finding.
 - If Spec was marked `no spec source provided`, report exactly that and report no Spec findings.
 
 **Classification rule when a finding could belong to either axis:** route it to the axis whose source **defines** the constraint.

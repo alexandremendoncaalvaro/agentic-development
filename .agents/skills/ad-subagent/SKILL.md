@@ -11,6 +11,10 @@ Custom Codex agents are standalone TOML files. Required fields: `name`, `descrip
 </background_information>
 
 <instructions>
+Before delegating, pass the goal, exact constraints, authoritative inputs and versions, expected output, an observable acceptance check and a stop condition. Send a fresh reviewer the target and standard without the author's conclusions. Ask for the inputs actually checked, missing evidence and what would reverse the answer. Verify the returned artifact against the request before relying on it. Delivery of a prompt alone proves no source was read.
+
+Optional preflight for concurrent writes. Compare the workers' intended files. To check concrete paths, pipe a JSON array such as `[{"worker":"api","writes":["src/api.js"]},{"worker":"ui","writes":["src/ui.js"]}]` to `node .agents/skills/ad-subagent/scripts/check-owners.mjs`. Substitute the loaded skill directory for a user installation. Omit readers. Use distinct worker names and literal repo-relative file paths. Exit 0 means no declared overlap, 1 lists conflicts, 2 rejects invalid input. The check folds case and slashes conservatively. Review aliases, generated files and shared contracts separately. Assign one writer or serialize conflicting changes, then check again if scope grows.
+
 Step 1 — confirm target.
 - Name: lowercase identifier, preferably snake_case or kebab-case. This is the agent identity Codex uses when spawning or referring to it. Use the same name for the filename: `.codex/agents/<name>.toml` unless the user has an existing host convention.
 - Personal or project: `~/.codex/agents/<name>.toml` (personal, shared across projects) vs `.codex/agents/<name>.toml` (project, committed). Default: project.

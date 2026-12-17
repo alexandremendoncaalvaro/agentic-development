@@ -83,6 +83,8 @@ Interview UX: for plan approval and coupling-acceptance prompts, use Codex's `re
 <output_contract>
 No file written. Output is structured conversation: vertical plan (interface + behaviors-to-test + first behavior + approval), tracer bullet (test + red + minimum code + green), per-behavior incremental loop with refactor on green, close-out with rationale, per-cycle checklist confirmation.
 
+At close-out, tie each changed expectation to a reproducible result on the tested revision. When several slices deliver one behavior, check the integrated result. For a regression, compare the same stimulus before and after. Distinguish an assertion failure from a missing test or broken setup. Green on both may prove preservation, but cannot demonstrate a fix. If the task already uses the optional ad-task proof check, append the new observation in Notes and rerun it.
+
 When the change is committed, the behaviors covered, the deepening that surfaced, and the rejected couplings (if any) go into the commit message body. When a task file exists, the same content lands in the task's `Notes` log under a dated entry.
 
 Next: use `/ad-commit` to land the change atomically per behavior cluster; `/ad-review` (WORKFLOW §10) before merge; route to `/ad-deepen` if a refactor surfaces larger than GREEN-phase scope allows and the design friction is load-bearing; route to `/ad-diagnose` if unexpected test regressions appear during the cycle.
