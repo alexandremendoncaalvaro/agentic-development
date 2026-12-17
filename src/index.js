@@ -1,3 +1,4 @@
+import { visualCommand } from './commands/visual.js';
 import { Command } from 'commander';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -62,6 +63,17 @@ export async function run(argv) {
     .option('--dry-run', 'preview the action plan without removing files')
     .option('--force', 'also remove user-edited files recorded in agentic state')
     .action(uninstallCommand);
+
+  program
+    .command('visual <output>')
+    .description('Save a private offline briefing to a new HTML file')
+    .option('--target <id>', 'check acceptance records against a supplied immutable artifact ID')
+    .option('--demo', 'show the fictional example without reading this project')
+    .addHelpText(
+      'after',
+      '\n1 Invalid arguments or output already exists.\n2 Cannot generate or write the HTML file.'
+    )
+    .action(visualCommand);
 
   // No-args + interactive TTY → show the picker. Anything else (flags,
   // subcommand, --help, --version, piped stdin) falls through to commander.
