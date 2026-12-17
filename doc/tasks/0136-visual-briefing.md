@@ -1,9 +1,9 @@
-# Task `0135`: Offline visual briefing
+# Task `0136`: Offline visual briefing
 
 **Status:** in-progress
 **Created:** 2026-12-17
 **Scope ref:** doc/adr/0090-show-the-work-in-progress-briefing-in-the-session-plugin.md
-**Evidence ref:** doc/research/0051-ground-visual-briefing.md
+**Evidence ref:** doc/research/0052-ground-visual-briefing.md
 
 ## Context
 

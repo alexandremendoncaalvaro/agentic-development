@@ -1,8 +1,8 @@
-# GROUND-0051: Offline visual briefing
+# GROUND-0052: Offline visual briefing
 
 **Status:** recorded
 **Decision:** Use the bundled briefing and native HTML components for an opt-in snapshot.
-**Decision ref:** doc/tasks/0135-visual-briefing.md
+**Decision ref:** doc/tasks/0136-visual-briefing.md
 **Confidence:** Strong
 **Stakes:** medium × reversible
 
@@ -33,4 +33,4 @@ No measured productivity claim. Revisit when the shared report carries explicit 
 
 ## Audit path
 
-Run node .agents/skills/ad-ground/scripts/validate-record.mjs doc/research/0051-ground-visual-briefing.md and recheck each source.
+Run node .agents/skills/ad-ground/scripts/validate-record.mjs doc/research/0052-ground-visual-briefing.md and recheck each source.
