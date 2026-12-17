@@ -50,6 +50,8 @@ In this order, take the first that resolves:
 
 If nothing resolves, mark the Spec axis as `no spec source provided` and the Spec sub-agent will skip with a one-line note rather than fabricate findings.
 
+For changed acceptance criteria, check for stale evidence on the Spec axis. Compare the current wording and tested target with the cited result. Reopen the source, including any required human decision. A passing coverage check alone establishes neither correctness nor authorization. Report uncovered changes with the affected criterion.
+
 ## Step 3 — Build two axis-bounded handoffs
 
 Each sub-agent will receive **only** the slice for its axis. Do not paste the Spec slice into the Standards handoff or vice versa — that's the bias the split exists to prevent.
@@ -89,14 +91,14 @@ Axis: Spec. Report only:
   (b) behaviour in the diff that wasn't asked for (scope creep);
   (c) requirements that look implemented but where the implementation
       looks wrong against the spec line.
-Quote the spec line for each finding. Skip Standards-axis findings — a
+Check changed criteria against the supplied evidence and its tested target. Report stale or missing support. Quote the spec line for each finding. Skip Standards-axis findings — a
 separate sub-agent covers those.
 
 --- DIFF ---
 <git diff output>
 
 --- SPEC SOURCES ---
-<task file Acceptance Criteria + Plan, originating spec (full text),
+<task file Acceptance Criteria + Plan, relevant dated Notes and evidence references for changed criteria, originating spec (full text),
 parent PRD (full text), recent commit messages for the range, originating
 issue body if fetched>
 

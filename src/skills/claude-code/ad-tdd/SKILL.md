@@ -103,6 +103,8 @@ No file written. Output is structured conversation:
 4. Close-out with rationale (Step 4): deepening and, for a stateful unit, the mutation sweep.
 5. Per-cycle checklist confirmation.
 
+At close-out, tie each changed expectation to a reproducible result on the tested revision. When several slices deliver one behavior, check the integrated result. For a regression, compare the same stimulus before and after. Distinguish an assertion failure from a missing test or broken setup. Green on both may prove preservation, but cannot demonstrate a fix. If the task already uses the optional ad-task proof check, append the new observation in Notes and rerun it.
+
 When the change is committed, the behaviors covered, the deepening that surfaced, and the rejected couplings (if any) go into the commit message body. When a task file exists, the same content lands in the task's `Notes` log under a dated entry.
 
 ## Next

@@ -42,6 +42,10 @@ Step 4 — editing guidance for later turns. When the user later works on the ta
 - never rewriting existing sections.
 
 Status flips to done only when every Acceptance Criterion and every Definition of Done item is checked. A checkbox is checked only after everything it names has actually happened — never in anticipation; split a bundled step (e.g. "open PR; merge on CI green") into separate items when its parts complete at different moments. A checked box claiming an unfinished step is a false record.
+In the optional pilot, if an existing human acceptance step is unclear, name the decision role and what they will inspect before work starts. At acceptance, record the version actually judged. Reuse a decision that still covers the result. A changed capture needs reassessment. A metric cannot supply human judgment. This creates no new approval step.
+
+For a disputed, changed or shared criterion, cite the tested target and result in Notes. When piloting automatic coverage on a local task, follow [the optional proof check](references/proof.md) and run `node .agents/skills/ad-task/scripts/check-proof.mjs <target>` with the task on stdin. Substitute the loaded skill directory for a user installation. Keep the external owner's format when it owns the work. Missing and stale records leave the check pending. Only a current failure is a negative observation. Existing tasks need no migration.
+
 </instructions>
 
 <template path="doc/tasks/NNNN-<slug>.md">

@@ -22,7 +22,7 @@ Step 3 — interview to fill. Ask one question per missing field, in this order:
 - Functional Requirements: testable statements. Plain bullets (no checkbox — Spec is decision-record per ADR-0030 §1; implementation tracking lives in per-Spec tasks).
 - Non-functional Requirements: perf / security / a11y / observability — only when binding.
 - Success Criteria: measurable per WORKFLOW.md §1. Plain bullets; pass/fail observable, not aspirational. Per-criterion progress tracking lives in per-Spec tasks.
-- Edge Cases: empty inputs, large inputs, concurrent access, missing prerequisites, permission errors.
+- Edge Cases: empty inputs, large inputs, concurrent access, missing prerequisites, permission errors. In the optional pilot, for a risky boundary with unclear failure behavior, consider one concrete failure and an unaffected control. State the observable outcome for both. With one invalid file, an atomic batch leaves stored data unchanged while a partial import keeps valid files. Use the agreed policy. Skip this exercise for copy changes or an already covered case.
 - Out of Scope: explicit non-goals.
 - Open Questions: deferred decisions. Each becomes an ADR or a documented punt.
 - Related: ADRs touched, tasks implementing it (lazy), other specs this one supersedes or depends on.

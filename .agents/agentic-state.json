@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "kitVersion": "1.7.0",
+  "kitVersion": "1.8.1",
   "agent": "codex",
   "skills": {
     "ad-5s": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-5s/agents/openai.yaml",
@@ -21,7 +21,7 @@
       ]
     },
     "ad-adr": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-adr/agents/openai.yaml",
@@ -42,7 +42,7 @@
       ]
     },
     "ad-architecture": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-architecture/agents/openai.yaml",
@@ -63,7 +63,7 @@
       ]
     },
     "ad-archive": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-archive/agents/openai.yaml",
@@ -80,7 +80,7 @@
       ]
     },
     "ad-audit": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-audit/agents/openai.yaml",
@@ -105,7 +105,7 @@
       ]
     },
     "ad-bootstrap": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-bootstrap/agents/openai.yaml",
@@ -126,7 +126,7 @@
       ]
     },
     "ad-brief": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-brief/agents/openai.yaml",
@@ -151,7 +151,7 @@
       ]
     },
     "ad-commit": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-commit/agents/openai.yaml",
@@ -168,7 +168,7 @@
       ]
     },
     "ad-community-docs": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-community-docs/agents/openai.yaml",
@@ -193,7 +193,7 @@
       ]
     },
     "ad-deepen": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-deepen/agents/openai.yaml",
@@ -210,7 +210,7 @@
       ]
     },
     "ad-derisk": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-derisk/agents/openai.yaml",
@@ -218,12 +218,12 @@
         },
         {
           "path": ".agents/skills/ad-derisk/SKILL.md",
-          "sourceSha": "a68c0902c162b371c5cb1ef19c9959117054c5f51b06a404f5dab78fcbd95081"
+          "sourceSha": "05b2d3d0e38a533606b5dba109c5fa6de04033e7d888595df18450ce603938fd"
         }
       ]
     },
     "ad-design": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-design/agents/openai.yaml",
@@ -236,7 +236,7 @@
       ]
     },
     "ad-diagnose": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-diagnose/agents/openai.yaml",
@@ -257,7 +257,7 @@
       ]
     },
     "ad-domain": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-domain/agents/openai.yaml",
@@ -274,7 +274,7 @@
       ]
     },
     "ad-drift": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-drift/agents/openai.yaml",
@@ -291,7 +291,7 @@
       ]
     },
     "ad-grill-me": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-grill-me/agents/openai.yaml",
@@ -304,7 +304,7 @@
       ]
     },
     "ad-ground": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-ground/agents/openai.yaml",
@@ -329,7 +329,7 @@
       ]
     },
     "ad-guidelines": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-guidelines/agents/openai.yaml",
@@ -350,7 +350,7 @@
       ]
     },
     "ad-handoff": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-handoff/agents/openai.yaml",
@@ -371,7 +371,7 @@
       ]
     },
     "ad-hooks": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-hooks/agents/openai.yaml",
@@ -436,7 +436,7 @@
       ]
     },
     "ad-level-up": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-level-up/agents/openai.yaml",
@@ -453,7 +453,7 @@
       ]
     },
     "ad-merge": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-merge/agents/openai.yaml",
@@ -470,7 +470,7 @@
       ]
     },
     "ad-next": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-next/agents/openai.yaml",
@@ -491,7 +491,7 @@
       ]
     },
     "ad-philosophy": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-philosophy/agents/openai.yaml",
@@ -504,7 +504,7 @@
       ]
     },
     "ad-pr": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-pr/agents/openai.yaml",
@@ -521,7 +521,7 @@
       ]
     },
     "ad-prd": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-prd/agents/openai.yaml",
@@ -538,7 +538,7 @@
       ]
     },
     "ad-prism": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-prism/agents/openai.yaml",
@@ -599,7 +599,7 @@
       ]
     },
     "ad-project-state": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-project-state/agents/openai.yaml",
@@ -620,7 +620,7 @@
       ]
     },
     "ad-publish": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-publish/agents/openai.yaml",
@@ -665,7 +665,7 @@
       ]
     },
     "ad-question-me": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-question-me/agents/openai.yaml",
@@ -678,7 +678,7 @@
       ]
     },
     "ad-release": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-release/agents/openai.yaml",
@@ -703,7 +703,7 @@
       ]
     },
     "ad-report": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-report/agents/openai.yaml",
@@ -740,7 +740,7 @@
       ]
     },
     "ad-research": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-research/agents/openai.yaml",
@@ -757,7 +757,7 @@
       ]
     },
     "ad-review": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-review/agents/openai.yaml",
@@ -769,7 +769,7 @@
         },
         {
           "path": ".agents/skills/ad-review/SKILL.md",
-          "sourceSha": "3b0b0ddf597af6d9db12d3dd99b485532939a0769ec22648f81009003ab158f9"
+          "sourceSha": "b66871e53c07a122faea9be69de2d7819c9beaf10abd7babb9faf344a017dd92"
         },
         {
           "path": ".codex/agents/fresh-context-reviewer.toml",
@@ -778,7 +778,7 @@
       ]
     },
     "ad-roadmap": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-roadmap/agents/openai.yaml",
@@ -795,7 +795,7 @@
       ]
     },
     "ad-rules": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-rules/agents/openai.yaml",
@@ -812,7 +812,7 @@
       ]
     },
     "ad-skill": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-skill/agents/openai.yaml",
@@ -825,7 +825,7 @@
       ]
     },
     "ad-spec": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-spec/agents/openai.yaml",
@@ -841,12 +841,12 @@
         },
         {
           "path": ".agents/skills/ad-spec/SKILL.md",
-          "sourceSha": "2c6f06bf7dde87f0036dd4c3240baf86c130598767150274518888ec256d4e9d"
+          "sourceSha": "e4bdc5be03358b96b20c7776b7d6b1754a8d541a421b99e3d1be3458d2439726"
         }
       ]
     },
     "ad-spike": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-spike/agents/openai.yaml",
@@ -871,28 +871,40 @@
       ]
     },
     "ad-subagent": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-subagent/agents/openai.yaml",
           "sourceSha": "57e5e26528df870eae882faed4da4fd140b9fbb2a93fe5a02984497d4e048771"
         },
         {
+          "path": ".agents/skills/ad-subagent/scripts/check-owners.mjs",
+          "sourceSha": "e799f31b49f9bfa3fb597d86809ac05c9010cc7e503e5f70bfec99a50f8aa055"
+        },
+        {
           "path": ".agents/skills/ad-subagent/SKILL.md",
-          "sourceSha": "e713bab84a436008c9bc35602d3830b4f3e89b9669be3402cbb19cbd8c695046"
+          "sourceSha": "7ef9e8c2a519b2a59e4949396c448ee7a773677ccfda52ae0eea1ee937ec0133"
         }
       ]
     },
     "ad-task": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-task/agents/openai.yaml",
           "sourceSha": "b228d613e10b18903bf30792ae463d26da75b0abd6cd667e12e435751203e190"
         },
         {
+          "path": ".agents/skills/ad-task/references/proof.md",
+          "sourceSha": "d71d415d54d1fa9fed286f8144fe77f7b221aea584d66c0bbeb9eb449c80e579"
+        },
+        {
           "path": ".agents/skills/ad-task/references/task-template.md",
           "sourceSha": "b6d9c9dbed853d31b7211a268783bc3f37bc0f6629cb5239cba59d657248fe61"
+        },
+        {
+          "path": ".agents/skills/ad-task/scripts/check-proof.mjs",
+          "sourceSha": "aeb9d94bd2e6e4675769351e0efec612eb6a36b06641ae5c43ef44037b4840a3"
         },
         {
           "path": ".agents/skills/ad-task/scripts/next-number.mjs",
@@ -904,12 +916,12 @@
         },
         {
           "path": ".agents/skills/ad-task/SKILL.md",
-          "sourceSha": "2d093b367df6d0934d9e0696b752a1845ad0185c8f8bb5f029604e1fd54eca45"
+          "sourceSha": "d4c3b443d1dfc6cb519af9e278b417ce68087e3c020209f5870ae36326d23333"
         }
       ]
     },
     "ad-tdd": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-tdd/agents/openai.yaml",
@@ -917,12 +929,12 @@
         },
         {
           "path": ".agents/skills/ad-tdd/SKILL.md",
-          "sourceSha": "e59d2ee49358e31ca4dd59bd7606a4669110a94e5eb60518476d8a87db75349e"
+          "sourceSha": "395835401d84dc66b9ed158ff56603b9a844a79b8b4165ba930b3cf2195bbdf8"
         }
       ]
     },
     "ad-tdg": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-tdg/agents/openai.yaml",
@@ -935,7 +947,7 @@
       ]
     },
     "ad-template-tune": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-template-tune/agents/openai.yaml",
@@ -960,7 +972,7 @@
       ]
     },
     "ad-update": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-update/agents/openai.yaml",
@@ -973,7 +985,7 @@
       ]
     },
     "ad-voice": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-voice/agents/openai.yaml",
@@ -1002,7 +1014,7 @@
       ]
     },
     "ad-voice-tune": {
-      "version": "1.7.0",
+      "version": "1.8.1",
       "files": [
         {
           "path": ".agents/skills/ad-voice-tune/agents/openai.yaml",

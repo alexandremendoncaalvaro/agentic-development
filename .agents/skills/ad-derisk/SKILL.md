@@ -27,6 +27,8 @@ Each retirement produces evidence graded per WORKFLOW §17 Axis 1. When an unkno
 
 Step 4 — re-score (the loop). Update the register: each unknown is now Strong, Conditional, or still Insufficient (§17 Axis 2). Insufficient ones go back to Step 3 for a deeper pass, or become a named accepted risk carrying a mitigation.
 
+Optional pilot for a **refuted assumption**. Where the owner already records risk, append one dated entry to the existing risk record. Link the observation to each affected decision or acceptance criterion, the correction and the evidence that needs repeating. If nothing depends on it, record “no impact” and why. Reopen only affected checks. Follow the owning process for scope changes. A statement of intent can settle a product choice but cannot establish platform behavior.
+
 Step 5 — stop criterion. Stop when every critical unknown is Strong, or Conditional with a named mitigation, and the residual technical risk has fallen below the non-technical risks (time-to-market, building the wrong thing). Not before — that is building in the dark; not after — that is over-engineering. "Critical" is proportional to stakes times irreversibility, the same §17 bar.
 
 Step 6 — hand off the de-risked design. Report the resolved register (each unknown with its §17 grade), links to the spikes and ADRs the loop spawned, and the design that is now ready to build. Route to ad-spec to formalize the feature, ad-adr to record a binding decision, and ad-tdd to build.
