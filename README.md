@@ -4,6 +4,16 @@
 
 It is not an agent runtime, a framework, or a product-management tool. It installs local skills and documentation; the host agent still does the work, and you retain every consequential decision.
 
+## Offline visual briefing
+
+From the project root, run `agentic visual path/to/briefing.html` with a new path in a private directory outside version control. Open the file in a browser with JavaScript enabled. Use Ctrl K to search and Escape to dismiss details. The interface is in Brazilian Portuguese and retains original checklist text. Regenerate into a new file to refresh.
+
+Supply `--target <immutable-id>` to compare local acceptance records with the tested artifact using the bundled acceptance checker. The identifier appears in the file. Use a non-sensitive digest. The checker reads recorded results without executing tests or verifying the referenced material.
+
+The export contains project content. Keep it private. It uses the bundled briefing's active task, plan and acceptance summary, omits note bodies, and never contacts a service. Missing evidence stays unknown. The review map connects sections for inspection. It cannot infer task dependencies or test verdicts. Use `agentic visual example.html --demo` for a separate fictional workflow including linked tests and a product decision.
+
+For local visual regression checks, run `node scripts/verify-visual.mjs <trusted-reference.html> <playwright-core/index.mjs>` with Chrome and a local Playwright installation. The optional check renders both documents in the same browser. The CLI itself needs neither browser tooling nor a build step.
+
 ## Start here
 
 From a project root, install the complete skill set for both hosts:

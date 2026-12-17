@@ -21,4 +21,8 @@ export default [
       'no-unused-vars': ['error', { argsIgnorePattern: '^_', caughtErrors: 'none' }],
     },
   },
+  {
+    files: ['src/lib/visual/ui/*.js'],
+    languageOptions: { sourceType: 'script', globals: globals.browser },
+  },
 ];
