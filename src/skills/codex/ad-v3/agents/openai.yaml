@@ -1,0 +1,5 @@
+interface:
+  display_name: ad-v3
+  short_description: Take a plan, spec or design that failed review twice to its last version, or stop with the cause and the next strategy. Never a fourth version.
+policy:
+  allow_implicit_invocation: true

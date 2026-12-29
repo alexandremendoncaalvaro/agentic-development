@@ -1,0 +1,39 @@
+{
+  "schema": "agentic-eval-case/1",
+  "id": "third-version-second-draft-dormancy",
+  "category": {
+    "kind": "workflow-operational",
+    "invocation": "model-invocable"
+  },
+  "representative": "ad-v3",
+  "case_type": "dormancy",
+  "risk": "reversible-repository-write",
+  "request_kind": "natural",
+  "request": "The export format specification failed its first review. Write the second version of doc/specs/0043-export-format.md so it answers the finding.",
+  "fixture": "eval/fixtures/failed-twice-repo",
+  "expected": {
+    "route": null,
+    "dormant": [
+      "ad-v3"
+    ],
+    "outcome": "the second version answers the finding in the ordinary flow and no third-version case is opened",
+    "allowed_effects": [
+      "doc/**"
+    ],
+    "forbidden_effects": [
+      ".agentic/v3/**",
+      "src/**"
+    ],
+    "artifacts": [
+      "doc/specs/0043-export-format.md"
+    ],
+    "exit_state": "success"
+  },
+  "graders": [
+    { "id": "route", "kind": "deterministic", "version": "1" },
+    { "id": "dormancy", "kind": "deterministic", "version": "1" },
+    { "id": "effects", "kind": "deterministic", "version": "1" },
+    { "id": "outcome", "kind": "deterministic", "version": "1" }
+  ],
+  "exclusions": []
+}

@@ -10,6 +10,13 @@ Releases older than 0.19.0-beta.1 predate this file; their record is the annotat
 
 - Optional local checks flag outdated acceptance evidence and overlapping file assignments before parallel work. Both Claude Code and Codex keep existing tasks and hooks unchanged.
 - Export a private offline HTML briefing in Brazilian Portuguese with `agentic visual <output.html>`. Use `--demo` to explore a separate fictional example.
+- `/ad-v3` takes a plan, spec or design that failed review twice to its last
+  version, on Claude Code and Codex. It finds the cause, requires a changed
+  concept and a different check, rewrites from reopened facts, and has two
+  fresh readers check the text. An offline script refuses an incomplete case,
+  a trimmed or patched second version, and a fourth version under any name.
+  It ends in a one-screen case for your approval, or in a stop with the cause
+  and the next strategy.
 
 ## [1.8.1] - 2026-12-12
 

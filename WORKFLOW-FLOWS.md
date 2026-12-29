@@ -457,6 +457,44 @@ flowchart TD
 
 Source: `WORKFLOW.md` sections 10-12 and 15.
 
+## A Third Version Of Failed Work
+
+Use this when a plan, spec or design failed review twice. A first or second version stays in the ordinary review flow.
+
+```mermaid
+flowchart TD
+    Failed["Two versions failed review"]
+    V3["/ad-v3<br>freeze the history, find the cause"]
+    Third{"Third version already failed?"}
+    Concept{"Does a concept change?"}
+    Ground["/ad-ground and /ad-derisk<br>new measure, reopened facts"]
+    Size{"Depends on something unmeasured?"}
+    Write["Write the whole version again"]
+    Readers["Two fresh readers<br>claims, and whether the concept changed"]
+    Case["One-screen case<br>owner approves the final review"]
+    Final["/ad-review<br>once, over the whole version"]
+    Stop["Stop<br>cause and next strategy"]
+    Land["Continue the work"]
+
+    Failed --> V3
+    V3 --> Third
+    Third -->|yes| Stop
+    Third -->|no| Concept
+    Concept -->|no| Stop
+    Concept -->|yes| Ground
+    Ground --> Size
+    Size -->|yes| Stop
+    Size -->|no| Write
+    Write --> Readers
+    Readers -->|wrong approach, repeated problem, or same concept| Stop
+    Readers -->|clean| Case
+    Case --> Final
+    Final -->|fails| Stop
+    Final -->|passes| Land
+```
+
+Source: `WORKFLOW.md` sections 4, 10, 15 and 17; `ad-v3` skill contract.
+
 ## Close The Work
 
 Use this when code is already changed and you need to decide how to land or hand it off.

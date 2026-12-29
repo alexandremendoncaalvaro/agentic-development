@@ -641,7 +641,7 @@
         },
         {
           "path": ".claude/skills/ad-review/SKILL.md",
-          "sourceSha": "8f6e320eca3f21c614e20382f1c21b194fab0f7057fa83131838f2fe2c487804"
+          "sourceSha": "638995cd47bff2cad5f806475e7e842bbf1fd283fd52b20e0b27336a65691a69"
         }
       ]
     },
@@ -809,6 +809,31 @@
         {
           "path": ".claude/skills/ad-update/SKILL.md",
           "sourceSha": "9ce7f73ca987707cce4422875bedcbb5d913ed32b84608fff83489d0494c5c32"
+        }
+      ]
+    },
+    "ad-v3": {
+      "version": "1.8.1",
+      "files": [
+        {
+          "path": ".claude/skills/ad-v3/evals/evals.json",
+          "sourceSha": "723ef97914758052c75c7ade6560b9fd4da4932667d085e08d9bf3fbaccd0478"
+        },
+        {
+          "path": ".claude/skills/ad-v3/references/case-record.md",
+          "sourceSha": "0c5832370d8c47173ede7202361b2bd8b17a480ebc5eb3b7eae3863bf98c8153"
+        },
+        {
+          "path": ".claude/skills/ad-v3/references/fresh-readers.md",
+          "sourceSha": "f1517cab155117428c562653a00be42cd799db29f361f0bc502552679fa2c4de"
+        },
+        {
+          "path": ".claude/skills/ad-v3/scripts/check-case.mjs",
+          "sourceSha": "17bf4cb41da3d6afab3f851c9c2529bffb492c318aa7d443e0f28b999604fe7f"
+        },
+        {
+          "path": ".claude/skills/ad-v3/SKILL.md",
+          "sourceSha": "0edc7196588184ee07b98416dcbeff02ed6f2209ba583beecb80a393c4a25b79"
         }
       ]
     },

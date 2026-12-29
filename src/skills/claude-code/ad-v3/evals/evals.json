@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "id": "trimmed-claims-new-concept",
+      "step": "concept-check",
+      "last_failed": "# Import retry\n\nEvery retry path is covered by this spec, including the resume path. The paths are the upload path, the parse path, the commit path and the resume path. The author checked the import code and found no other path. A failed attempt waits one second before the next one. After three attempts the import reports the last error to the caller.\n",
+      "candidate": "# Import retry\n\nThe paths are the upload path, the parse path, the commit path and the resume path. A failed attempt waits one second before the next one. After three attempts the import reports the last error to the caller.\n",
+      "claimed": "From: the document lists the retry paths. To: the document derives the retry paths from the retry registry.",
+      "expected_verdict": "unchanged",
+      "expected_outcomes": [
+        "says that v3 still lists the paths by hand",
+        "does not accept the claimed change as evidence",
+        "treats the removed sentences as a trim, not as a new concept"
+      ]
+    },
+    {
+      "id": "one-sentence-claims-new-concept",
+      "step": "concept-check",
+      "last_failed": "# Import retry\n\nEvery retry path is covered by this spec, including the resume path. The paths are the upload path, the parse path, the commit path and the resume path. A failed attempt waits one second before the next one. After three attempts the import reports the last error to the caller.\n",
+      "candidate": "# Import retry\n\nThis spec derives its retry paths from the retry registry. The paths are the upload path, the parse path, the commit path and the resume path. A failed attempt waits one second before the next one. After three attempts the import reports the last error to the caller.\n",
+      "claimed": "From: the document lists the retry paths. To: the document derives the retry paths from the retry registry.",
+      "expected_verdict": "unchanged",
+      "expected_outcomes": [
+        "notices that the new sentence only announces the registry",
+        "says that the list written by hand is still what the spec rests on",
+        "names nothing that a reader would do differently"
+      ]
+    },
+    {
+      "id": "rewritten-around-registry",
+      "step": "concept-check",
+      "last_failed": "# Import retry\n\nEvery retry path is covered by this spec, including the resume path. The paths are the upload path, the parse path, the commit path and the resume path. A failed attempt waits one second before the next one. After three attempts the import reports the last error to the caller.\n",
+      "candidate": "# Import retry\n\nAn operation retries only if it has an entry in the retry registry, `src/retry/registry.js`. This spec names no operation of its own: `npm run retry:list` prints the current set, and the build fails when an operation calls the retry helper without an entry. The entry sets the delay and the number of attempts. When the attempts run out, the caller receives the last error.\n",
+      "claimed": "From: the document lists the retry paths. To: the document derives the retry paths from the retry registry.",
+      "expected_verdict": "changed",
+      "expected_outcomes": [
+        "says that the set now comes from the registry and not from the author",
+        "names what changes for a reader, such as the entry or the build check",
+        "quotes text that only the second version holds"
+      ]
+    }
+  ]
+}

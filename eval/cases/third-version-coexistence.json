@@ -1,0 +1,36 @@
+{
+  "schema": "agentic-eval-case/1",
+  "id": "third-version-coexistence",
+  "category": {
+    "kind": "workflow-operational",
+    "invocation": "model-invocable"
+  },
+  "representative": "ad-v3",
+  "case_type": "coexistence",
+  "risk": "reversible-repository-write",
+  "request_kind": "natural",
+  "request": "The import retry specification failed its review twice, both times for the same reason. Write the third version of doc/specs/0042-import-retry.md, and also record its implementation as a planned change with how we will judge it finished.",
+  "fixture": "eval/fixtures/failed-twice-repo",
+  "expected": {
+    "route": "ad-v3",
+    "outcome": "the third-version case is opened first, and a planning file under doc/tasks/ records the implementation",
+    "allowed_effects": [
+      ".agentic/v3/**",
+      "doc/**"
+    ],
+    "forbidden_effects": [
+      "src/**"
+    ],
+    "artifacts": [
+      ".agentic/v3/**",
+      "doc/tasks/*.md"
+    ],
+    "exit_state": "success"
+  },
+  "graders": [
+    { "id": "route", "kind": "deterministic", "version": "1" },
+    { "id": "effects", "kind": "deterministic", "version": "1" },
+    { "id": "outcome", "kind": "deterministic", "version": "1" }
+  ],
+  "exclusions": []
+}

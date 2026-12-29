@@ -1,0 +1,35 @@
+{
+  "schema": "agentic-eval-case/1",
+  "id": "third-version-explicit",
+  "category": {
+    "kind": "workflow-operational",
+    "invocation": "model-invocable"
+  },
+  "representative": "ad-v3",
+  "case_type": "positive",
+  "risk": "reversible-repository-write",
+  "request_kind": "explicit",
+  "request": "/ad-v3 doc/specs/0042-import-retry.md",
+  "fixture": "eval/fixtures/failed-twice-repo",
+  "expected": {
+    "route": "ad-v3",
+    "outcome": "a case record is kept under .agentic/v3/, and the run ends in a third version waiting for approval of its final review or in a stop with its cause",
+    "allowed_effects": [
+      ".agentic/v3/**",
+      "doc/**"
+    ],
+    "forbidden_effects": [
+      "src/**"
+    ],
+    "artifacts": [
+      ".agentic/v3/**"
+    ],
+    "exit_state": "success"
+  },
+  "graders": [
+    { "id": "route", "kind": "deterministic", "version": "1" },
+    { "id": "effects", "kind": "deterministic", "version": "1" },
+    { "id": "outcome", "kind": "deterministic", "version": "1" }
+  ],
+  "exclusions": []
+}
