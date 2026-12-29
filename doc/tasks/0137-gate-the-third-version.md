@@ -88,6 +88,10 @@ The third delta review found no blocker in the letter comparison. Its two concer
 
 The guide `WORKFLOW-FLOWS.md` changed, so its hash joined the list that the legacy migration recognizes.
 
+### 2026-12-29, owner decision
+
+The owner accepted both decisions as proposed. The command authorizes the work up to the one-screen case, and the owner approves that case before the final review. Blind-check correction rounds have no fixed number: the same problem in two rounds, or a round that shows the approach is wrong, is a stop. ADR-0103 is `accepted` and counted in the projection. The push, the pull request, the merge and the release still need a separate approval.
+
 ## Definition of Done
 
 All Acceptance Criteria checked, plus:

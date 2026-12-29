@@ -1,6 +1,6 @@
 # ADR-0103: Gate a third version behind a changed concept and a different measure
 
-**Status:** proposed
+**Status:** accepted
 **Date:** 2026-12-29
 **Deciders:** Alexandre Alvaro
 **Related:** ADR-0057 (deterministic steps as bundled scripts), ADR-0085 (effects gated in the skill), ADR-0091 (review the uncovered delta once), GROUND-0053 (evidence)
