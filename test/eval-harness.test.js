@@ -828,6 +828,7 @@ test("the coverage report names every category intersection and every representa
     'ad-hooks',
     'ad-pr',
     'ad-review',
+    'ad-v3',
   ]);
   assert.ok(report.intersections['spec-driven/model-invocable'].includes('ad-bootstrap'));
   assert.deepEqual(report.representatives['ad-bootstrap'].case_types, [

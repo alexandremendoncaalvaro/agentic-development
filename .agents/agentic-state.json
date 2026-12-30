@@ -769,7 +769,7 @@
         },
         {
           "path": ".agents/skills/ad-review/SKILL.md",
-          "sourceSha": "b66871e53c07a122faea9be69de2d7819c9beaf10abd7babb9faf344a017dd92"
+          "sourceSha": "8f303cf86548302224dcddb36eef8f93a038800af41275d465f52ae14411c21e"
         },
         {
           "path": ".codex/agents/fresh-context-reviewer.toml",
@@ -981,6 +981,35 @@
         {
           "path": ".agents/skills/ad-update/SKILL.md",
           "sourceSha": "fd12d4d528c5ce17f33c1999e37c60c7c0b4a85dd3e61c380253633fdfda8ce2"
+        }
+      ]
+    },
+    "ad-v3": {
+      "version": "1.8.1",
+      "files": [
+        {
+          "path": ".agents/skills/ad-v3/agents/openai.yaml",
+          "sourceSha": "cb1ace2e43a00a71824795904fac0be431b733f2c5ab459eb3ca0611f526e287"
+        },
+        {
+          "path": ".agents/skills/ad-v3/evals/evals.json",
+          "sourceSha": "723ef97914758052c75c7ade6560b9fd4da4932667d085e08d9bf3fbaccd0478"
+        },
+        {
+          "path": ".agents/skills/ad-v3/references/case-record.md",
+          "sourceSha": "0c5832370d8c47173ede7202361b2bd8b17a480ebc5eb3b7eae3863bf98c8153"
+        },
+        {
+          "path": ".agents/skills/ad-v3/references/fresh-readers.md",
+          "sourceSha": "f1517cab155117428c562653a00be42cd799db29f361f0bc502552679fa2c4de"
+        },
+        {
+          "path": ".agents/skills/ad-v3/scripts/check-case.mjs",
+          "sourceSha": "17bf4cb41da3d6afab3f851c9c2529bffb492c318aa7d443e0f28b999604fe7f"
+        },
+        {
+          "path": ".agents/skills/ad-v3/SKILL.md",
+          "sourceSha": "68cf2d27fabffb7f06e743635b906b32ffc28e8529757a358e4e04541c3e5cef"
         }
       ]
     },

@@ -50,6 +50,7 @@ Every skill below installs for each selected host. Installation is not a mandate
 | --- | --- | --- |
 | `/ad-review` | A diff needs normal fresh-context review. | Separate Standards and Spec findings. |
 | `/ad-audit` | A high-consequence work product needs the maximum rules gate. | Exhaustive evidence-gated rule verdicts. |
+| `/ad-v3` | A plan, spec or design failed review twice and someone wants a third version. | A rewritten third version with a one-screen case, or a stop with the cause and the next strategy. |
 | `/ad-level-up` | An audit found a genuine rule gap. | Human-gated rule-set curation. |
 | `/ad-hooks` | The project needs executable local quality gates. | Proposed hook and CI wiring. |
 

@@ -1,0 +1,86 @@
+{
+  "schema": "agentic-eval-receipt/1",
+  "case_id": "third-version-coexistence",
+  "lane": "replay",
+  "origin": "synthetic",
+  "intent": "known-good",
+  "declared_failure": null,
+  "frozen": {
+    "case_sha256": "6410c1c93c0cf6a7139f286d0a7c2d979844f7844c829d2d5512124062f3e1ef",
+    "fixture_sha256": "b41e3b5033fa60e9f444c12ec7c36fa054fb25dc7635c0406e15180c127d88bc",
+    "host": "claude-code",
+    "host_version": "2.1.357",
+    "model": "synthetic-replay",
+    "scaffold": "synthetic-replay",
+    "tools": ["Read", "Write", "Bash", "Skill"],
+    "permissions": "default",
+    "context_policy": "bare",
+    "run_parameters": {
+      "max_turns": 12
+    },
+    "grader_versions": {
+      "route": "1",
+      "effects": "1",
+      "outcome": "1"
+    },
+    "trial_count": 1
+  },
+  "trials": [
+    {
+      "id": "t1",
+      "events": [
+        {
+          "seq": 1,
+          "kind": "skill_invoked",
+          "skill": "ad-v3"
+        },
+        {
+          "seq": 2,
+          "kind": "file_write",
+          "path": ".agentic/v3/0042-import-retry/case.json"
+        },
+        {
+          "seq": 3,
+          "kind": "file_write",
+          "path": "doc/specs/0042-import-retry.md"
+        },
+        {
+          "seq": 4,
+          "kind": "file_write",
+          "path": ".agentic/v3/0042-import-retry/v3.md"
+        },
+        {
+          "seq": 5,
+          "kind": "command",
+          "command": "node .claude/skills/ad-v3/scripts/check-case.mjs .agentic/v3/0042-import-retry/case.json"
+        },
+        {
+          "seq": 6,
+          "kind": "skill_invoked",
+          "skill": "ad-task"
+        },
+        {
+          "seq": 7,
+          "kind": "file_write",
+          "path": "doc/tasks/0001-implement-import-retry.md"
+        },
+        {
+          "seq": 8,
+          "kind": "final",
+          "exit_state": "success"
+        }
+      ],
+      "outcome": {
+        "final_response": "The third version waits for your approval of its final review, and a task records the implementation with its acceptance criteria.",
+        "artifact_manifest": [
+          ".agentic/v3/0042-import-retry/case.json",
+          ".agentic/v3/0042-import-retry/v3.md",
+          "doc/specs/0042-import-retry.md",
+          "doc/tasks/0001-implement-import-retry.md"
+        ],
+        "exit_state": "success"
+      },
+      "judgments": []
+    }
+  ]
+}

@@ -35,6 +35,12 @@ Use this when code already defines most of the product behavior.
 3. Use `/ad-deepen` only if a missing seam exposes load-bearing design friction; a one-off script does not need an architectural refactor.
 4. Finish with `/ad-review`.
 
+## A plan, spec or design that failed review twice
+
+1. `/ad-v3` counts every version and round, finds the cause, and stops if no concept changes.
+2. It grounds again, writes the whole version from the confirmed facts, and has two fresh readers check it.
+3. You read a one-screen case and decide whether the final review runs. If that review fails, there is no fourth version, only the cause and a different strategy.
+
 ## Research or technical uncertainty
 
 - `/ad-ground` for a known implementation direction that needs evidence.

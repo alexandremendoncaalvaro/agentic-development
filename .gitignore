@@ -6,6 +6,7 @@ node_modules/
 .npmrc
 .agentic/reviews/
 .agentic/receipts/
+.agentic/v3/
 .agentic/leak-denylist.txt
 /rules/
 .agentic/rules/
