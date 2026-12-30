@@ -1,6 +1,6 @@
 # Task `0137`: Gate the third version of failed work
 
-**Status:** in-progress
+**Status:** done
 **Created:** 2026-12-29
 **Scope ref:** doc/product/PRD.md § MVP tier — Workflow-operational core
 **Evidence ref:** doc/research/0053-ground-third-version-gate.md
@@ -92,6 +92,12 @@ The guide `WORKFLOW-FLOWS.md` changed, so its hash joined the list that the lega
 
 The owner accepted both decisions as proposed. The command authorizes the work up to the one-screen case, and the owner approves that case before the final review. Blind-check correction rounds have no fixed number: the same problem in two rounds, or a round that shows the approach is wrong, is a stop. ADR-0103 is `accepted` and counted in the projection. The push, the pull request, the merge and the release still need a separate approval.
 
+### Merged
+
+#214 merged as `b111d4b` with the owner's approval, from head `f6f3dd2`. CI on that head was green on Ubuntu and Windows, Node 22.13.0 and 24.x. No npm release yet.
+
+Three gaps stay open and are stated in #214. No live run has ended in an accepted case. The skill has not been run on Codex. The final removal of the text filters was checked by tests and measurement, with no new reviewer.
+
 ## Definition of Done
 
 All Acceptance Criteria checked, plus:
@@ -99,4 +105,4 @@ All Acceptance Criteria checked, plus:
 - [x] Local tests pass (or N/A documented in Notes)
 - [x] Code review completed (human or fresh-context reviewer per WORKFLOW §10)
 - [x] No orphan `TODO`/`FIXME` introduced
-- [ ] Status updated to `done` and Notes log closes the task
+- [x] Status updated to `done` and Notes log closes the task
