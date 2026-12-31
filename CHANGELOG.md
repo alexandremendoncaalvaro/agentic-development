@@ -6,6 +6,8 @@ Releases older than 0.19.0-beta.1 predate this file; their record is the annotat
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-12-30
+
 ### Added
 
 - Optional local checks flag outdated acceptance evidence and overlapping file assignments before parallel work. Both Claude Code and Codex keep existing tasks and hooks unchanged.
